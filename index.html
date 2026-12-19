@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+    <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A personal introduction, research interests, and papers.">
+    <title>Tarun Yadav | Physics PhD</title>
+    <style>
+    :root { color-scheme: light; --ink: #182a2b; --muted: #5b6c69; --paper: #f5f3ec; --line: #cbd3cc; --accent: #9b583b; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.65; }
+    a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: .25em; }
+    a:hover { color: var(--accent); }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .wrap { width: min(1080px, 88%); margin: auto; }
+    .top { border-bottom: 1px solid var(--line); }
+    nav { min-height: 86px; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+    .brand { font-family: Georgia, serif; font-size: 1.12rem; font-weight: bold; text-decoration: none; letter-spacing: .02em; }
+    .navlinks { display: flex; flex-wrap: wrap; gap: 1.5rem; font-size: .85rem; }
+    .navlinks a { text-decoration: none; }
+    .hero { display: grid; grid-template-columns: 1.25fr .75fr; gap: 4rem; align-items: center; min-height: 480px; padding: 5rem 0; }
+    .eyebrow, .number { color: var(--accent); font-size: .72rem; font-weight: 700; letter-spacing: .17em; text-transform: uppercase; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; line-height: 1.08; }
+    h1 { font-size: clamp(3.5rem, 8vw, 7rem); letter-spacing: -.045em; margin: .5rem 0 1.5rem; }
+    .lead { max-width: 31rem; color: var(--muted); font-size: 1.12rem; }
+    .cta { display: inline-block; margin-top: 1rem; padding: .75rem 1.1rem; background: var(--ink); color: white; text-decoration: none; font-size: .85rem; }
+    .cta:hover { color: white; background: var(--accent); }
+    .orbit { aspect-ratio: 1; max-width: 330px; width: 100%; justify-self: end; border: 1px solid var(--line); border-radius: 50%; position: relative; }
+    .orbit::before, .orbit::after { content: ""; position: absolute; inset: 20% -5%; border: 1px solid #97aaa1; border-radius: 50%; transform: rotate(-35deg); }
+    .orbit::after { transform: rotate(35deg); border-color: #c68d73; }
+    .dot { position: absolute; width: 10px; height: 10px; background: var(--accent); border-radius: 50%; top: 48%; left: 48%; }
+    .section { border-top: 1px solid var(--line); padding: 4.5rem 0; display: grid; grid-template-columns: .35fr 1fr; gap: 3rem; }
+    .section h2 { font-size: clamp(2.3rem, 4vw, 3.5rem); margin-bottom: 1.2rem; }
+    .section p { max-width: 42rem; color: var(--muted); }
+    .placeholder { color: var(--muted); border-left: 2px solid #c68d73; padding-left: 1rem; }
+    .paper-row { border-top: 1px solid var(--line); padding: 1.3rem 0 0; margin-top: 2rem; }
+    .paper-row h3 { font-family: Georgia, serif; font-weight: 400; font-size: 1.4rem; margin-bottom: .25rem; }
+    footer { background: var(--ink); color: #e6ece5; padding: 2rem 0; font-size: .83rem; }
+    footer .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    @media (max-width: 700px) { nav { align-items: flex-start; padding: 1.4rem 0; flex-direction: column; gap: .7rem; } .hero { grid-template-columns: 1fr; padding: 4rem 0; gap: 2rem; } .orbit { max-width: 220px; justify-self: start; } .section { grid-template-columns: 1fr; gap: .8rem; padding: 3.5rem 0; } }
+    </style>
+    </head>
+    <body>
+        <header class="top"><nav class="wrap" aria-label="Main navigation"><a class="brand" href="#top">Tarun Yadav</a><div class="navlinks"><a href="#about">About</a><a href="#research">Research</a><a href="#notes">Notes</a><a href="#lectures">Lectures</a><a href="#papers">Papers</a><a href="#contact">Contact</a></div></nav></header>
+        <main id="top" class="wrap">
+        <section class="hero" aria-labelledby="intro-title"><div><p class="eyebrow">Physics · PhD student</p><h1 id="intro-title">Tarun Yadav</h1><p class="lead">I am a physics PhD student at IIT Kanpur. Welcome to my personal introduction and research page.</p><a class="cta" href="#research">Explore my research →</a></div><div class="orbit" aria-hidden="true"><span class="dot"></span></div></section>
+        <section class="section" id="about"><div class="number">01 / About</div><div><h2>A little about me</h2><p class="placeholder">I am a physics PhD student at IIT Kanpur.</p></div></section>
+        <section class="section" id="research"><div class="number">02 / Research</div><div><h2>Questions I work on</h2><p class="placeholder">My research interests include quantum many-body physics and non-equilibrium physics.</p></div></section>
+        <section class="section" id="notes"><div class="number">03 / Physics notes</div><div><h2>Notes &amp; ideas</h2><p>A space for physics notes to be added over time.</p><div class="paper-row"><h3>Notes</h3><p class="placeholder">Notes will be shared here.</p></div></div></section>
+        <section class="section" id="lectures"><div class="number">04 / Lectures</div><div><h2>Recorded lectures</h2><p>A space for future recordings.</p><div class="paper-row"><h3>Lectures</h3><p class="placeholder">Recordings will be shared here.</p></div></div></section>
+        <section class="section" id="papers"><div class="number">05 / Papers</div><div><h2>Selected papers</h2><p>A place for papers and preprints as they become available.</p><div class="paper-row"><h3>Paper details</h3><p class="placeholder">Papers and preprints will be shared here.</p></div></div></section>
+        <section class="section" id="contact"><div class="number">06 / Contact</div><div><h2>Get in touch</h2><p class="placeholder"><a href="https://github.com/tarun4254">GitHub</a></p></div></section>
+        </main>
+        <footer><div class="wrap"><span>Tarun Yadav · Physics PhD student</span><span>Personal academic website</span></div></footer>
+        </body>
+        </html>
